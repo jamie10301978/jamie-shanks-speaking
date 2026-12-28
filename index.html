@@ -194,6 +194,13 @@
       .white { background: var(--white); }
       .dark { background: #000000; color: #ffffff; }
       .section-head { max-width: 40rem; margin-bottom: 28px; }
+      .section-head.heading-fit { max-width: none; }
+      @media (min-width: 901px) {
+        .section-head.heading-fit h2 {
+          white-space: nowrap;
+          font-size: clamp(1.7rem, 2.6vw, 2.45rem);
+        }
+      }
 
       .marquee {
         overflow: hidden;
@@ -558,7 +565,7 @@
             <div class="hero-meta">
               <span>60 or 90 min</span>
               <span>In-person and virtual</span>
-              <span>Zero speaking fees</span>
+              <span>Actionable workshop</span>
             </div>
             <div class="hero-actions">
               <a class="btn btn-primary" href="https://getlevrg.com/calendar/" target="_blank" rel="noopener noreferrer">Check 2027 Availability</a>
@@ -586,7 +593,7 @@
 
       <section class="band white" id="problem">
         <div class="wrap">
-          <div class="section-head">
+          <div class="section-head heading-fit">
             <p class="eyebrow">The room</p>
             <h2>Prep work is eating selling time.</h2>
           </div>
@@ -631,8 +638,8 @@
           </div>
           <div class="pillars">
             <article class="pillar"><h3>Mindset</h3><p>Build a team of agents. Keep a human on every send.</p></article>
-            <article class="pillar"><h3>Skill set</h3><p>Signals, warm paths, 5 people per account.</p></article>
-            <article class="pillar"><h3>Toolkit</h3><p>Live agents, then 3 setups to copy.</p></article>
+            <article class="pillar"><h3>Skill set</h3><p>Signals, warm paths. Surround the buying committee.</p></article>
+            <article class="pillar"><h3>Toolkit</h3><p>3 workflows to copy.</p></article>
           </div>
           <div class="toggle" role="tablist" aria-label="Agenda length">
             <button type="button" role="tab" id="tab-60" aria-controls="agenda-60" aria-selected="true">60-minute keynote</button>
@@ -662,7 +669,7 @@
         <div class="wrap">
           <div class="section-head">
             <p class="eyebrow">Toolkit</p>
-            <h2>7 tools. 1 Grok Bot in the middle.</h2>
+            <h2>Grok Bot auto-connected to all your sales tools</h2>
           </div>
           <figure class="orbit" aria-label="Grok Bot connected to HubSpot, Salesforce, Clay, ZoomInfo, Apollo, LinkedIn, and Email.">
             <svg class="orbit-lines" viewBox="0 0 980 760" aria-hidden="true"></svg>
@@ -721,7 +728,7 @@
         <div class="wrap">
           <div class="section-head">
             <p class="eyebrow">Zero-cost setups</p>
-            <h2>3 setups. No new software.</h2>
+            <h2>3 workflows that book meetings</h2>
           </div>
           <div class="setups">
             <article class="setup-card">
@@ -749,8 +756,8 @@
       <section class="band sage" id="org">
         <div class="wrap">
           <div class="section-head">
-            <p class="eyebrow">Live bot teams</p>
-            <h2>Peter’s team of 15. Polly’s of 13.</h2>
+            <p class="eyebrow">Bot teams</p>
+            <h2>My live bot teams</h2>
           </div>
           <div class="org-human">
             <strong>Human Rep</strong>
@@ -758,14 +765,14 @@
           </div>
           <div class="org-stem" aria-hidden="true"></div>
           <div class="org-tabs" role="tablist" aria-label="Bot teams">
-            <button class="btn btn-primary" type="button" id="pod-tab-peter" aria-selected="true">Peter · 15</button>
-            <button class="btn btn-soft" type="button" id="pod-tab-polly" aria-selected="false">Polly · 13</button>
+            <button class="btn btn-primary" type="button" id="pod-tab-peter" aria-selected="true">Prospecting team of 15</button>
+            <button class="btn btn-soft" type="button" id="pod-tab-polly" aria-selected="false">Account management team of 13</button>
           </div>
           <div class="pods">
             <article class="pod is-active" id="pod-peter">
               <div class="leader peter">
                 <strong>Peter the Prospector</strong>
-                <small>Head of Net-New Prospecting · 15 on the team</small>
+                <small>Prospecting team of 15</small>
               </div>
               <div class="group">
                 <h3>Research · 5</h3>
@@ -805,7 +812,7 @@
             <article class="pod" id="pod-polly">
               <div class="leader">
                 <strong>Polly the Portfolio Manager</strong>
-                <small>Head of Account Expansion · 13 on the team</small>
+                <small>Account management team of 13</small>
               </div>
               <div class="group">
                 <h3>Research · 5</h3>
