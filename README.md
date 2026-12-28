@@ -5,7 +5,8 @@ Vite site for the Grok Bot for Business Development keynote and workshop landing
 ## Edit
 
 - Copy and layout: `index.html`
-- Portrait: `public/assets/jamie-shanks-portrait.jpg`
+- Hero portrait: `public/assets/jamie-shanks-portrait.jpg`
+- Stage photo: `public/assets/jamie-shanks-stage.jpg`
 - Link preview image: `public/og.jpg`
 
 ## Run
